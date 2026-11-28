@@ -20,7 +20,7 @@ showTOC: true
 ---
 
 ![](20170619_212603.avif)
-{ .article-image-left mode="lightbox" miniature-width=200 }
+{ .article-image-left .mobile-display-bloc mode="lightbox" miniature-width=200 }
 
 ![](20170619_213403.avif)
 { .article-image-right mode="lightbox" miniature-width=200 }

@@ -17,13 +17,13 @@
 
 
 @media (max-width: 600px) {
-    .article-image {
-        float: none;
-        display: block;
-        max-width: 100%;
-        width: 100% !important;
-        margin: 1rem auto;
-    }
+  .article-image {
+      float: none;
+      display: block;
+      max-width: 100%;
+      width: 100% !important;
+      margin: 1rem auto;
+  }
 }
 
 .clear-float {
@@ -209,6 +209,13 @@ body.sidebar-open .sidebar-toggle .icon-close {
     inset: 0;
     background: rgba(0, 0, 0, .4);
   }
+
+  /* Mobile tests */
+  .mobile-display-bloc {
+    display: block;
+    float: none;
+  }
+
 }
 
 /* pinned articles */
