@@ -21,10 +21,10 @@ ShowToc: true
 ---
 
 ![](P1010424.avif)
-{ .article-image-left mode="lightbox" miniature-width=200 }
+{ .article-image-left .mobile-display-bloc mode="lightbox" miniature-width=200 }
 
 ![](P1010400.avif)
-{ .article-image-right mode="lightbox" miniature-width=200 }
+{ .article-image-right  mode="lightbox" miniature-width=200 }
 
 L'idée de ce projet est de pouvoir **adapter n'importe quelle télécommande de modélisme sur un ordinateur** par le biais du port **USB**. Côté ordinateur, rien d'extraordinaire, on veut simplement obtenir un nouveau **périphérique de type joystick**. Dans mon projet j'utilise une télécommande 4 voies, de ce fait l'adaptateur va "faire croire" (émuler) à l'ordinateur la présence d'un joystick USB 4 axes. La particularité de l'adaptateur vient du fait qu'au lieux d'utiliser la prise écolage sur la télécommande, nous utilisons simplement le récepteur de la télécommande (ou un récepteur compatible à la même fréquence). Ce sont donc les signaux reçus par le récepteur qui seront traités par l'adaptateur. Ce procédé à un avantage incontestable qui est celui de vous offrir la possibilité de vous servir de votre télécommande (sans fils) pour piloter un modèle dans FMS ou votre simulateur ou jeu favoris.
 
