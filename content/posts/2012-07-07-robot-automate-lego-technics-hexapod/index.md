@@ -16,7 +16,6 @@ description: Concevez un robot automate Lego Technic à 6 pattes ! Apprenez à c
 
 ---
 
-
 ![Robot lego hexapode](P1010101.avif)
 { .article-image-left mode="lightbox" miniature-width=200 }
 
@@ -95,21 +94,20 @@ Les interrupteurs sont tous les 3 alimentés en air comprimé de simultanément.
 
 
 ## Séquence de déplacement
-  
+
 Maintenant que nous avons notre ensemble de 3 sous ensembles à contrôler et 3 interrupteurs montés sur les vérins, nous pouvons nous attaquer à la partie câblage de la tuyauterie. C'est ce fameux câblage qui va permettre de créer la séquence de déplacement. Le principe de déplacement que l'on souhaite obtenir est très simple. On pourrait le résumer en ces quelques points:  
-  
+
 
  1. Monter le coté droit du robot (en actionnant les deux vérins de milieu montés en parallèle)
  2. Avancer les pattes de droite et (simultanément ou pas) reculer les pattes de gauche.
  3. Descendre le coté droit, et donc obligatoirement le coté gauche monte
  4. Reculer les pattes de droite et (simultanément ou pas) avancer les pattes de gauche.
 
-  
 Cette séquence pourra être codée grâce a la connectique des tuyaux sur les 3 vérins (je dis 3 car je considère les 2 vérins du milieu comme un seul étant donné qu'ils sont montés en parallèle entre eux grâce a deux T ) et les 3 interrupteurs. Pour que ce soit plus simple a visualiser appelons les 3 ensembles de vérins à contrôler V1, V2, V3. et les 3 interrupteurs I1, I2, I3. Le V1 c'est le vérin de gauche contrôlant les 2 pattes avant et droite de gauche, le V2 c'est le vérin de droite et enfin le V3 c'est les deux vérins montés en parallèle et s'occupant de soulever le coté gauche et le coté droit du robot (pattes de milieu). Les vérins V1, V2, V3 activent respectivement les interrupteurs I1, I2, I3. L'idée du montage de la tuyauterie c'est de faire en sorte que l'interrupteur In contrôle le vérin V(n-1) et est activé par le vérin Vn. En gros I3 doit contrôler V2, I2 doit contrôler V1 et le I1 doit contrôler V3. Comme vous pouvez le voir cela donne une boucle au final.  
-  
+
 Vous aurez sans doute besoin de corriger les sens de déplacement des vérins. Le plus simple reste de déterminer ces sens par la pratique. Selon le sens de la connexion de chaque vérin sur chaque interrupteur, le mouvement général peut être modifié. Exemple le robot peut tourner sur lui même au lieu d'avance en ligne droite.  
-  
-  
+
+
 ## Photos  du robot Hexapode en légo Technics
 
 {{% gallery %}}
