@@ -147,6 +147,11 @@ body.sidebar-open .sidebar-toggle .icon-close {
 
 /* Sous 900px la sidebar sort du flux et arrive en tiroir depuis la droite. */
 @media (max-width: 900px) {
+
+  .hide-on-mobile {
+    display: none !important;
+  }
+
   .site-header {
     position: relative;
   }
