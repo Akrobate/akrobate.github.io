@@ -23,7 +23,7 @@ showTOC: true
 { .article-image-left .mobile-display-bloc mode="lightbox" miniature-width=200 }
 
 ![](20170619_213403.avif)
-{ .article-image-right mode="lightbox" miniature-width=200 }
+{ .article-image-right .hide-on-mobile mode="lightbox" miniature-width=200 }
 
 
 Dans cet article nous allons voir comment réaliser un programmateur de microcontrôleur atmega328 avec le Bootloader de l'Arduino. Pourquoi spécifiquement ce microcontrôleur là ? Simplement parce que ce dernier équipe le très répandu Arduino UNO. L'objectif premier étant de s'affranchir de la grosse carte que représente l'arduino Uno pour ne garder que l'essentiel (a savoir le microcontrôleur en boîtier dip 28 ainsi que quelques composants classiques) et pouvoir disposer à peu de choses près des mêmes fonctionnalités. Donc ici nous allons partir du principe que votre atmega328 vous a été livré vierge de toute programmation (pas de bootloader). Pour cette raison en premier lieu nous verrons comment charger le bootloader (compatible Arduino IDE), puis en deuxième lieu comment charger vos programmer dans la mémoire du contrôleur et enfin nous réaliserons un petit chenillard avec notre « Arduino Uno » fraîchement programmé !
